@@ -19,8 +19,8 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@playwright/test": "1.65.1",
-    "@types/chrome": "0.3.9",
+    "@playwright/test": "1.65.2",
+    "@types/chrome": "0.3.10",
     "@types/node": "22.20.7",
     "@types/selenium-webdriver": "4.35.7",
     "@vitest/coverage-v8": "5.1.2",
