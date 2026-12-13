@@ -1,5 +1,32 @@
 # Changelog
 
+## [0.14.1](https://github.com/roystondwork-dev/portcheck/compare/v0.14.0...v0.14.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** minimatch 11.0.10, glob 14.0.7 and cross-spawn 7.1.2 in the extensions ([af811f9](https://github.com/roystondwork-dev/portcheck/commit/af811f94ee836028a0a196864f18ad1ebb8ec82c))
+* **vscode:** satisfy typescript-eslint 8.73's no-unsafe-class-instance-assignment ([b4324b1](https://github.com/roystondwork-dev/portcheck/commit/b4324b14c05595fac1db62985c34eb2c65f11c12))
+* **zed:** serde_json 1.0.157 for RUSTSEC-2026-0649, -0650 and -0659 ([913f9af](https://github.com/roystondwork-dev/portcheck/commit/913f9afec315cb201624050d72b2b9788e02f85d))
+* **zed:** url 2.5.9 for RUSTSEC-2026-0592; Dependabot for the Zed extension; Glama badge ([90a5579](https://github.com/roystondwork-dev/portcheck/commit/90a5579c41ef31ef43945b5f6204295185845887))
+
+
+### Build & Release
+
+* **deps:** bump the browser-npm-deps group ([7194e6e](https://github.com/roystondwork-dev/portcheck/commit/7194e6eb43291731f1a273e60aad74f62b136475))
+* **deps:** bump the browser-npm-deps group ([9965d1a](https://github.com/roystondwork-dev/portcheck/commit/9965d1a9ffdfcb375195beddef59627e65bb1a9a))
+* **deps:** bump the browser-npm-deps group across 1 directory with 4 updates ([af21ec3](https://github.com/roystondwork-dev/portcheck/commit/af21ec34ebb5f5213a852d801a81726c68cd5c48))
+* **deps:** bump the browser-npm-deps group across 1 directory with 6 updates ([d9c0383](https://github.com/roystondwork-dev/portcheck/commit/d9c038321b1fa8cb31ec6f22cae293f5946ec5da))
+* **deps:** bump the go-deps group across 1 directory with 2 updates ([3cb63c1](https://github.com/roystondwork-dev/portcheck/commit/3cb63c1bcbc8f288564c7e13eaf6831307ba0572))
+* **deps:** bump the go-deps group across 1 directory with 3 updates ([fc90e8b](https://github.com/roystondwork-dev/portcheck/commit/fc90e8b7c0613cdd9c6037761c5cf29c58fc4103))
+* **deps:** bump the go-deps group across 1 directory with 5 updates ([0a080f1](https://github.com/roystondwork-dev/portcheck/commit/0a080f102e1f14ccc91426b22d6ec2e20fd322f5))
+* **deps:** bump the go-deps group across 1 directory with 7 updates ([7e57b17](https://github.com/roystondwork-dev/portcheck/commit/7e57b1771ed3c838d84700ef984fddcf8b726996))
+* **deps:** bump the npm-deps group ([91db86b](https://github.com/roystondwork-dev/portcheck/commit/91db86b03fe75aa1cf409422fbee534f7b977adc))
+* **deps:** bump the npm-deps group across 1 directory with 3 updates ([519fc20](https://github.com/roystondwork-dev/portcheck/commit/519fc2013b694faf47ca4d67c23a10f9ed5c2987))
+* **deps:** bump the npm-deps group across 1 directory with 5 updates ([cd9d97a](https://github.com/roystondwork-dev/portcheck/commit/cd9d97abb20bc86271f99c816de1de47b0d5f8d4))
+* Go 1.27.5 for GO-2026-7052 (net/http HTTP/2 client) ([b27ce03](https://github.com/roystondwork-dev/portcheck/commit/b27ce03f6d37993a3b1524d52a6db37384ec23d8))
+* **winget:** include the privacy policy URL in manifests ([c75e4ff](https://github.com/roystondwork-dev/portcheck/commit/c75e4ff5615646909f3851683e880b6f4f394bf0))
+
 ## [0.14.0](https://github.com/roystondwork-dev/portcheck/compare/v0.13.0...v0.14.0) (2026-11-11)
 
 
