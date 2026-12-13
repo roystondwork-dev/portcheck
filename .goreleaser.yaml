@@ -148,6 +148,7 @@ winget:
       interactive terminal UI.
     license: MIT
     license_url: https://github.com/roystondwork-dev/portcheck/blob/main/LICENSE
+    privacy_url: https://roystondwork-dev.github.io/portcheck/privacy/
     copyright: Copyright (c) 2026 Royston D and portcheck contributors
     release_notes_url: "https://github.com/roystondwork-dev/portcheck/releases/tag/{{ .Tag }}"
     tags: [ports, network, netstat, lsof, cli, tui, developer-tools]
