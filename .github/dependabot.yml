@@ -45,6 +45,21 @@ updates:
         patterns: ["*"]
     commit-message:
       prefix: "build(deps)"
+  - package-ecosystem: npm
+    directory: /extensions/raycast
+    schedule:
+      interval: weekly
+    ignore:
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
+      # typescript-eslint supports TypeScript below 6.1 only; revisit when it supports 7.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
+    groups:
+      raycast-npm-deps:
+        patterns: ["*"]
+    commit-message:
+      prefix: "build(deps)"
   # The Zed extension (Rust, compiled to WebAssembly).
   - package-ecosystem: cargo
     directory: /extensions/zed
