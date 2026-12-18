@@ -12,9 +12,9 @@ one keystroke away.
 
 ## Install
 
-!!! note "Status"
-    The extension is on its way to the Raycast Store. Until then, build it from the
-    repository: `cd extensions/raycast && npm ci && npm run dev`.
+Install **portcheck** from the [Raycast Store](https://www.raycast.com/roystondwork-dev/portcheck),
+or search for "portcheck" in Raycast's Store command. To run it from the repository
+instead: `cd extensions/raycast && npm ci && npm run dev`.
 
 It needs the portcheck CLI ([install](../install.md)); the extension finds it in
 Homebrew, `~/.local/bin` or `~/go/bin`, or set its path in the extension's preferences.
