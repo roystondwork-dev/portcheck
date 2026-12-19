@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.14.2](https://github.com/roystondwork-dev/portcheck/compare/v0.14.1...v0.14.2) (2026-12-19)
+
+
+### Bug Fixes
+
+* **raycast:** vite 8.4.4 and semver 7.8.6; Dependabot for Raycast; link the Raycast Store ([c7c6e8c](https://github.com/roystondwork-dev/portcheck/commit/c7c6e8cc8d318cb71338ab33d0ca86cbeeb4ca55))
+
+
+### Build & Release
+
+* **deps:** bump the browser-npm-deps group across 1 directory with 5 updates ([d4a3a3f](https://github.com/roystondwork-dev/portcheck/commit/d4a3a3fbe6ff783275fd11b18d2e0fc0795a81fb))
+* **deps:** bump the go-deps group across 1 directory with 3 updates ([2d53e02](https://github.com/roystondwork-dev/portcheck/commit/2d53e025de18ce0d176d6f001833285df6902953))
+* **deps:** bump the npm-deps group across 1 directory with 4 updates ([15cbda6](https://github.com/roystondwork-dev/portcheck/commit/15cbda6b4e72f8f764936c03394540b50880c5d5))
+* drop local-prefix from .testcoverage.yml ([7dc4d92](https://github.com/roystondwork-dev/portcheck/commit/7dc4d92144ad80a0e14e957d54500cf6dcaf11ed))
+
 ## [0.14.1](https://github.com/roystondwork-dev/portcheck/compare/v0.14.0...v0.14.1) (2026-12-13)
 
 
